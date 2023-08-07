@@ -1,4 +1,4 @@
-Posterra is a platform for sharing posts from around the world about you favorite topics, trends, interests, art are so much more!
+Posterra is a platform for sharing posts from around the world about you favorite topics, trends, interests, art, and so much more!
 
 ### 1. Communities
 * Users can join any previously created community or and/or create new communities of their own.
