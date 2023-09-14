@@ -5,7 +5,7 @@
 
 ### 2. Posts
 * Users can view all posts from within any given community.
-* Registered Users can create a post for any community of which they belong.
+* Registered Users can create a post for any community.
 * Users can update or delete their posts at any time.
 
 ### 3. Comments
