@@ -1,5 +1,5 @@
 ### 1. Communities
-* Users can join any previously created community or and/or create new communities of their own.
+* Users can create new communities of their own.
 * Users can view any community. 
 * Users can update or delete their community at any time.
 
