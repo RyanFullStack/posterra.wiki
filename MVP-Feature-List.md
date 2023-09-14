@@ -14,7 +14,7 @@
 * Users can update or delete their comments at any time.
 
 ### 4. Votes
-* Users can view all votes for any given post or comment in any given community.
+* Users can view all votes for any given post or comment.
 * Users can add or remove a vote from any post or comment from within a community.
 * Users can change their votes at any time.
 
