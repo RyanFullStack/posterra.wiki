@@ -8,12 +8,12 @@
 * Registered Users can create a post for any community of which they belong.
 * Users can update or delete their posts at any time.
 
-#### 3. Comments
+### 3. Comments
 * Users can view all comments on any post within any community.
 * Users can comment on any post within a community of which they belong.
 * Users can update or delete their comments at any time.
 
-#### 4. Votes
+### 4. Votes
 * Users can view all votes for any given post or comment in any given community.
 * Users can add or remove a vote from any post or comment from within a community.
 * Users can change their votes at any time.
